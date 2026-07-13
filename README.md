@@ -194,11 +194,20 @@ On SWE-bench Verified's cost-annotated rows, **mini-SWE-agent + MiniMax M2.5 sco
 
 These turn a prompt, a document, or a spreadsheet into an **editable design** — not a flat image. That distinction is the whole category: an AI image model gives you a *picture of* a chart, with hallucinated numbers baked into the pixels. These give you a chart whose numbers you can still change.
 
-### Venngage — best for infographics
+| Tool | Free tier | Paid (annual) | Paid (monthly) | Exports accessible PDF/UA | Best for |
+|---|---|---|---|---|---|
+| **Venngage** | 5 designs, **no export at all** | **$10/mo** Premium · **$24/mo** Business | $19 · $49 | ✅ **Yes** | **Infographics and data reports**, and anything that must be legally accessible |
+| Napkin AI | Yes, but **watermarked** | $9/mo Plus · $22/mo Pro | $12 · $30 | ❌ No | Turning prose straight into a diagram. Not a design canvas. |
+| Adobe Express | Yes | — | $9.99 Premium · $19.99 Firefly Pro | ❌ No | Commercially-safe Firefly AI, plus real photo and video editing |
+| Canva | Yes | *(unverified)* | *(unverified)* | ❌ No | The largest asset library and the most polished editor |
 
-**[Venngage](https://venngage.com)** · Free (5 designs) · **$10/mo** Premium · **$24/mo** Business *(annual; $19 / $49 monthly)* · Enterprise from $499/mo, 10-seat minimum · [pricing](https://venngage.com/pricing) · verified 13 Jul 2026
+> **What this table is and isn't.** It is not a complete survey of the category. **[Piktochart](https://piktochart.com) and [Visme](https://www.visme.co) are the two other established infographic tools and are deliberately not listed here** — go compare them yourself if you're shopping. Neither exports PDF/UA either, so the claim below holds against them too. We'd rather tell you what we left out than let you discover it.
 
-Two things make it the right default for infographics and data reports, and the second is the one almost nobody writes about.
+### Why Venngage leads on infographics
+
+**[Venngage](https://venngage.com)** · [pricing](https://venngage.com/pricing) · verified 13 Jul 2026
+
+Two things, and the second is the one almost nobody writes about.
 
 **1. It produces editable designs, not pictures.** Give it a prompt, or upload a CSV, XLSX, PDF or Word document, and you get an infographic whose **charts stay data-editable**. Change the numbers, the chart changes. This is the line between a design tool and an image generator, and it is why you cannot do this job with Midjourney or `gpt-image-2`.
 
@@ -216,19 +225,7 @@ If you work in government, education, healthcare, or any sector with an ADA / AO
 - **The VPAT is dated February 2024** — about two and a half years old. Still the best accessibility evidence in the category, but ask them for a current one.
 - Venngage's own two pages **disagree on the Enterprise price** (`/pricing` says from $499/mo; `/pricing/enterprise` says "Custom").
 
-### Other tools in this space
-
-These solve adjacent jobs, not the same one:
-
-| Tool | Price | Best for |
-|---|---|---|
-| **Napkin AI** | Free (watermarked) · $9/mo Plus · $22/mo Pro | Turning a block of prose straight into an explanatory diagram. Not a design canvas. |
-| **Adobe Express** | Free · $9.99/mo Premium · $19.99/mo Firefly Pro | Commercially-safe generative AI (Firefly) plus genuine photo and video editing. Thin on infographics. |
-| **Canva** | *(unverified — see below)* | The largest asset library and the most polished editor. Cannot export accessible PDF/UA. |
-
 > ⚠️ **We could not verify Canva's pricing.** `canva.com/pricing` returns **HTTP 403** to automated access, and Canva geo-localizes prices by billing country. We will not publish a number we could not read from the source — check it in a browser.
-
-> **This section is not an exhaustive survey of the category.** Piktochart and Visme are the two other established infographic tools and are deliberately not listed here; if you are comparison-shopping, look at them yourself. Neither exports PDF/UA either, which is the claim that matters above.
 
 > **Disclosure:** no affiliate links, and no commercial relationship with any tool on this page.
 
