@@ -13,7 +13,7 @@
       "url": { "type": "string", "format": "uri" },
       "category": {
         "type": "string",
-        "enum": ["llm-api", "coding", "agents", "chat", "search", "writing", "image", "video", "audio", "local"]
+        "enum": ["llm-api", "coding", "agents", "chat", "search", "writing", "design", "image", "video", "audio", "local"]
       },
       "pricing": {
         "type": "string",

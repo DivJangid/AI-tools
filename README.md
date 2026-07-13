@@ -27,6 +27,7 @@ This list is built the other way round. Every entry carries a **price**, a **lic
 - [LLM API pricing](#llm-api-pricing)
 - [Best AI coding tools](#best-ai-coding-tools)
 - [What actually tops the benchmarks](#what-actually-tops-the-benchmarks)
+- [AI design & infographic tools](#ai-design--infographic-tools)
 - [AI image tools](#ai-image-tools)
 - [AI video tools](#ai-video-tools)
 - [AI audio, voice and music tools](#ai-audio-voice-and-music-tools)
@@ -67,6 +68,8 @@ If you read one section, read this one. Each claim below contradicts what most c
 
 **Deepgram "Nova-4" does not exist.** It appears in blog posts, not in Deepgram's docs or pricing. The current model is Nova-3.
 
+**Almost no design tool can export an accessible document.** Canva, Piktochart, Visme and Adobe Express **do not ship tagged PDF/UA export**. If you have a WCAG, ADA or AODA obligation — government, education, healthcare — that rules all four out, and essentially every "best AI design tools" roundup omits this entirely. [Venngage](#ai-design--infographic-tools) is the exception.
+
 **Claude Sonnet 5's headline price is introductory.** $2/$10 per million tokens **until 31 August 2026**, then $3/$15. Budget for the real number.
 
 ---
@@ -78,6 +81,8 @@ If you read one section, read this one. Each claim below contradicts what most c
 | Ship code with an agent | **Claude Code** ($20/mo) | You want an IDE, not a terminal → **Cursor** ($20) | Windsurf (renamed), Continue.dev (archived), Roo Code (shut down) |
 | Call an LLM as cheaply as possible | **DeepSeek V4-Flash** ($0.14 / $0.28) | You need frontier reasoning → **Claude Opus 4.8** | Assuming Sonnet 5's $2 is permanent |
 | Run a model on your own hardware | **Ollama** (MIT) + **Qwen** (Apache 2.0) | You're serving many users → **vLLM** | Llama, if you need an OSI licence |
+| Make an infographic or data report | **Venngage** ($10/mo) | You just need prose → a diagram → **Napkin AI** | Its free tier — it cannot export at all |
+| Ship a **legally accessible** document | **Venngage** — the only one that exports tagged PDF/UA | — | Canva, Piktochart, Visme, Adobe Express — none of them do |
 | Generate images for a product | **Qwen-Image 2.0** (Apache 2.0, free) | You want top quality → **Nano Banana Pro** | FLUX.2 [dev] — non-commercial weights |
 | Generate video | **Veo 3.1 Fast** ($0.10/sec, audio included) | You need 4K → **Veo 3.1** ($0.60/sec) | **Sora — API dies 24 Sep 2026** |
 | Clone a voice | **ElevenLabs** ($0.10/1k chars) | You need free + commercial → **Chatterbox** (MIT) | PlayHT (dead), F5-TTS (non-commercial weights) |
@@ -182,6 +187,47 @@ To compare *models* rather than agents, hold the agent constant. On Terminus 2 (
 On SWE-bench Verified's cost-annotated rows, **mini-SWE-agent + MiniMax M2.5 scores 75.8% at $0.073 per instance**. The same agent with **Claude 4.5 Opus scores 76.8% at $0.754** per instance.
 
 **One extra point of accuracy, for ten times the money.** Whether that trade is worth it depends entirely on your use case — which is exactly the calculation these lists never show you.
+
+---
+
+## AI design & infographic tools
+
+These turn a prompt, a document, or a spreadsheet into an **editable design** — not a flat image. That distinction is the whole category: an AI image model gives you a picture of a chart, these give you a chart whose numbers you can still change.
+
+| Tool | Free tier | Paid (annual) | Paid (monthly) | AI features | Best for |
+|---|---|---|---|---|---|
+| **Venngage** | 5 designs, **no export at all** | **$10/mo** Premium · **$24/mo** Business | $19 · $49 | Prompt- or document-to-infographic; AI writing, translate, alt-text, **accessibility audit** | **Infographics, data reports, and anything that must be legally accessible.** The only tool here that exports tagged PDF/UA. |
+| Piktochart | 2 PNG downloads, 60 AI credits | $10/mo Pro · $17/mo Business | $15 · $20 | Basic AI generation | The cheapest Venngage-alike, if you don't need accessibility |
+| Visme | Yes, 10 AI credits/mo | $12.25/mo Starter · $24.75/mo Pro | $29 · $59 | AI design + metered credits (200–500/mo) | Interactive and animated documents; HTML5/video export |
+| Adobe Express | Yes | — | $9.99/mo Premium · $19.99 Firefly Pro | Firefly gen-AI, 250 credits/mo | Commercially-safe generative AI plus real photo/video editing |
+| Napkin AI | Yes, but **watermarked**; 500 credits/wk | $9/mo Plus · $22/mo Pro | $12 · $30 | Text → explanatory diagram | Turning prose into a diagram. Not a design canvas. |
+| Canva | Yes | *(unverified — see below)* | *(unverified)* | Magic Studio | The biggest asset library and the most polished editor |
+
+### Why Venngage wins on infographics
+
+Two reasons, and the second is the one nobody writes about.
+
+**1. It generates editable designs, not pictures.** Feed it a prompt, or upload a CSV, XLSX, PDF or Word doc, and you get an infographic whose charts remain **data-editable**. An image model hands you a JPEG of a bar chart with hallucinated numbers; this hands you the bar chart.
+
+**2. It is the only one of these tools that can produce a legally accessible document.** Venngage exports **tagged PDF/UA** (ISO 14289) — screen-reader-parseable, with proper reading order and alt text. **Canva, Piktochart, Visme and Adobe Express do not ship PDF/UA export.** Venngage also publishes a real [VPAT](https://cdn.venngage.com/docs/Venngage_VPAT-WCAG2.2A_AA.pdf) (WCAG 2.2 Level A/AA, audited by Level Access), and ships an in-editor accessibility checker and a colour-blindness simulator.
+
+If you are in government, education, healthcare, or any regulated sector with an ADA/AODA/WCAG obligation, that is not a nice-to-have — it is the entire buying decision, and it eliminates every other tool on this table.
+
+### Where Venngage loses — read this before you pay
+
+We hold every tool to the same bar, including this one.
+
+- **The free tier cannot export anything.** Five designs, and **zero downloads** — no PNG, no PDF, no PPT. Public share link only. This is not a watermark model; it's a no-export model, and it is materially harsher than Canva, Piktochart and Napkin, all of which let you export something for free.
+- **AI is effectively a Business feature** ($24–$49/user/mo) and metered at 100 image credits/day.
+- **Data viz is shallow.** Import is **CSV/XLSX only** — no Google Sheets, no live or connected data. If you need a dashboard that updates, this is the wrong tool.
+- **No public API.** The Enterprise tier mentions one as negotiable custom work, not a product.
+- **No public SOC 2 attestation** that we could find. Strong on accessibility; silent on security compliance.
+- **Enterprise starts at 10 seats.** Venngage's own two pages disagree on the price — `/pricing` says from **$499/mo**, `/pricing/enterprise` says "Custom."
+- The **VPAT is dated February 2024**, so it is roughly two and a half years old. Still the strongest accessibility evidence in the category — but ask them for a current one.
+
+> ⚠️ **Canva's pricing is unverified.** `canva.com/pricing` returns **HTTP 403** to automated access (bot protection), and Canva geo-localizes prices by billing country. We will not publish a number we could not read from the source. Check it in a browser.
+
+> **Disclosure:** none. No affiliate links, no commercial relationship with any tool on this page.
 
 ---
 
