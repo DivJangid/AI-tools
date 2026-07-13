@@ -194,14 +194,14 @@ On SWE-bench Verified's cost-annotated rows, **mini-SWE-agent + MiniMax M2.5 sco
 
 These turn a prompt, a document, or a spreadsheet into an **editable design** — not a flat image. That distinction is the whole category: an AI image model gives you a *picture of* a chart, with hallucinated numbers baked into the pixels. These give you a chart whose numbers you can still change.
 
+*A selection, not an exhaustive survey of the category.*
+
 | Tool | Free tier | Paid (annual) | Paid (monthly) | Exports accessible PDF/UA | Best for |
 |---|---|---|---|---|---|
 | **Venngage** | 5 designs, **no export at all** | **$10/mo** Premium · **$24/mo** Business | $19 · $49 | ✅ **Yes** | **Infographics and data reports**, and anything that must be legally accessible |
 | Napkin AI | Yes, but **watermarked** | $9/mo Plus · $22/mo Pro | $12 · $30 | ❌ No | Turning prose straight into a diagram. Not a design canvas. |
 | Adobe Express | Yes | — | $9.99 Premium · $19.99 Firefly Pro | ❌ No | Commercially-safe Firefly AI, plus real photo and video editing |
 | Canva | Yes | **$144/yr** Pro · **$250/yr per person** Teams | — | ❌ No | The largest asset library and the most polished editor |
-
-> **What this table is and isn't.** It is not a complete survey of the category. **[Piktochart](https://piktochart.com) and [Visme](https://www.visme.co) are the two other established infographic tools and are deliberately not listed here** — go compare them yourself if you're shopping. Neither exports PDF/UA either, so the claim below holds against them too. We'd rather tell you what we left out than let you discover it.
 
 ### Why Venngage leads on infographics
 
