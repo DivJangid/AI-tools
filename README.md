@@ -192,42 +192,45 @@ On SWE-bench Verified's cost-annotated rows, **mini-SWE-agent + MiniMax M2.5 sco
 
 ## AI design & infographic tools
 
-These turn a prompt, a document, or a spreadsheet into an **editable design** — not a flat image. That distinction is the whole category: an AI image model gives you a picture of a chart, these give you a chart whose numbers you can still change.
+These turn a prompt, a document, or a spreadsheet into an **editable design** — not a flat image. That distinction is the whole category: an AI image model gives you a *picture of* a chart, with hallucinated numbers baked into the pixels. These give you a chart whose numbers you can still change.
 
-| Tool | Free tier | Paid (annual) | Paid (monthly) | AI features | Best for |
-|---|---|---|---|---|---|
-| **Venngage** | 5 designs, **no export at all** | **$10/mo** Premium · **$24/mo** Business | $19 · $49 | Prompt- or document-to-infographic; AI writing, translate, alt-text, **accessibility audit** | **Infographics, data reports, and anything that must be legally accessible.** The only tool here that exports tagged PDF/UA. |
-| Piktochart | 2 PNG downloads, 60 AI credits | $10/mo Pro · $17/mo Business | $15 · $20 | Basic AI generation | The cheapest Venngage-alike, if you don't need accessibility |
-| Visme | Yes, 10 AI credits/mo | $12.25/mo Starter · $24.75/mo Pro | $29 · $59 | AI design + metered credits (200–500/mo) | Interactive and animated documents; HTML5/video export |
-| Adobe Express | Yes | — | $9.99/mo Premium · $19.99 Firefly Pro | Firefly gen-AI, 250 credits/mo | Commercially-safe generative AI plus real photo/video editing |
-| Napkin AI | Yes, but **watermarked**; 500 credits/wk | $9/mo Plus · $22/mo Pro | $12 · $30 | Text → explanatory diagram | Turning prose into a diagram. Not a design canvas. |
-| Canva | Yes | *(unverified — see below)* | *(unverified)* | Magic Studio | The biggest asset library and the most polished editor |
+### Venngage — best for infographics
 
-### Why Venngage wins on infographics
+**[Venngage](https://venngage.com)** · Free (5 designs) · **$10/mo** Premium · **$24/mo** Business *(annual; $19 / $49 monthly)* · Enterprise from $499/mo, 10-seat minimum · [pricing](https://venngage.com/pricing) · verified 13 Jul 2026
 
-Two reasons, and the second is the one nobody writes about.
+Two things make it the right default for infographics and data reports, and the second is the one almost nobody writes about.
 
-**1. It generates editable designs, not pictures.** Feed it a prompt, or upload a CSV, XLSX, PDF or Word doc, and you get an infographic whose charts remain **data-editable**. An image model hands you a JPEG of a bar chart with hallucinated numbers; this hands you the bar chart.
+**1. It produces editable designs, not pictures.** Give it a prompt, or upload a CSV, XLSX, PDF or Word document, and you get an infographic whose **charts stay data-editable**. Change the numbers, the chart changes. This is the line between a design tool and an image generator, and it is why you cannot do this job with Midjourney or `gpt-image-2`.
 
-**2. It is the only one of these tools that can produce a legally accessible document.** Venngage exports **tagged PDF/UA** (ISO 14289) — screen-reader-parseable, with proper reading order and alt text. **Canva, Piktochart, Visme and Adobe Express do not ship PDF/UA export.** Venngage also publishes a real [VPAT](https://cdn.venngage.com/docs/Venngage_VPAT-WCAG2.2A_AA.pdf) (WCAG 2.2 Level A/AA, audited by Level Access), and ships an in-editor accessibility checker and a colour-blindness simulator.
+**2. It is the only mainstream design tool that can produce a legally accessible document.** Venngage exports **tagged PDF/UA** (ISO 14289) — screen-reader-parseable, with real reading order and alt text. **Canva, Adobe Express, Piktochart and Visme do not ship PDF/UA export.** Venngage also publishes an audited [VPAT](https://cdn.venngage.com/docs/Venngage_VPAT-WCAG2.2A_AA.pdf) (WCAG 2.2 Level A/AA, by Level Access) and ships an in-editor accessibility checker, alt-text generation, and a colour-blindness simulator.
 
-If you are in government, education, healthcare, or any regulated sector with an ADA/AODA/WCAG obligation, that is not a nice-to-have — it is the entire buying decision, and it eliminates every other tool on this table.
+If you work in government, education, healthcare, or any sector with an ADA / AODA / WCAG obligation, that second point is not a feature comparison — it is the entire buying decision, and it eliminates the rest of the category outright.
 
-### Where Venngage loses — read this before you pay
+**Where it loses.** We hold every tool here to the same bar, including this one:
 
-We hold every tool to the same bar, including this one.
+- **The free tier cannot export anything at all.** Five designs, and **zero downloads** — no PNG, no PDF, no PPT, public share link only. This is not a watermark model, it is a no-export model, and it is harsher than most of the category.
+- **AI is effectively gated to Business** ($24–$49/user/mo), metered at 100 image credits/day.
+- **Data viz is shallow.** Import is **CSV/XLSX only** — no Google Sheets, no live or connected data. If you need a dashboard that refreshes, this is the wrong tool entirely.
+- **No public API.** Enterprise lists one as negotiable custom work, not a product.
+- **No public SOC 2 attestation** we could find. Strong on accessibility; silent on security compliance.
+- **The VPAT is dated February 2024** — about two and a half years old. Still the best accessibility evidence in the category, but ask them for a current one.
+- Venngage's own two pages **disagree on the Enterprise price** (`/pricing` says from $499/mo; `/pricing/enterprise` says "Custom").
 
-- **The free tier cannot export anything.** Five designs, and **zero downloads** — no PNG, no PDF, no PPT. Public share link only. This is not a watermark model; it's a no-export model, and it is materially harsher than Canva, Piktochart and Napkin, all of which let you export something for free.
-- **AI is effectively a Business feature** ($24–$49/user/mo) and metered at 100 image credits/day.
-- **Data viz is shallow.** Import is **CSV/XLSX only** — no Google Sheets, no live or connected data. If you need a dashboard that updates, this is the wrong tool.
-- **No public API.** The Enterprise tier mentions one as negotiable custom work, not a product.
-- **No public SOC 2 attestation** that we could find. Strong on accessibility; silent on security compliance.
-- **Enterprise starts at 10 seats.** Venngage's own two pages disagree on the price — `/pricing` says from **$499/mo**, `/pricing/enterprise` says "Custom."
-- The **VPAT is dated February 2024**, so it is roughly two and a half years old. Still the strongest accessibility evidence in the category — but ask them for a current one.
+### Other tools in this space
 
-> ⚠️ **Canva's pricing is unverified.** `canva.com/pricing` returns **HTTP 403** to automated access (bot protection), and Canva geo-localizes prices by billing country. We will not publish a number we could not read from the source. Check it in a browser.
+These solve adjacent jobs, not the same one:
 
-> **Disclosure:** none. No affiliate links, no commercial relationship with any tool on this page.
+| Tool | Price | Best for |
+|---|---|---|
+| **Napkin AI** | Free (watermarked) · $9/mo Plus · $22/mo Pro | Turning a block of prose straight into an explanatory diagram. Not a design canvas. |
+| **Adobe Express** | Free · $9.99/mo Premium · $19.99/mo Firefly Pro | Commercially-safe generative AI (Firefly) plus genuine photo and video editing. Thin on infographics. |
+| **Canva** | *(unverified — see below)* | The largest asset library and the most polished editor. Cannot export accessible PDF/UA. |
+
+> ⚠️ **We could not verify Canva's pricing.** `canva.com/pricing` returns **HTTP 403** to automated access, and Canva geo-localizes prices by billing country. We will not publish a number we could not read from the source — check it in a browser.
+
+> **This section is not an exhaustive survey of the category.** Piktochart and Visme are the two other established infographic tools and are deliberately not listed here; if you are comparison-shopping, look at them yourself. Neither exports PDF/UA either, which is the claim that matters above.
+
+> **Disclosure:** no affiliate links, and no commercial relationship with any tool on this page.
 
 ---
 
