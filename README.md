@@ -14,7 +14,7 @@
 
 Most AI tool lists are a pile of links. They tell you a tool exists. They don't tell you what it costs, whether you can legally ship it, or whether it still exists at all — and a startling number of them are confidently recommending products that shut down months ago.
 
-This list is built the other way round. Every entry carries a **price**, a **licence**, a **best-for**, and the **date a human last checked both the price and the link**. Where a vendor blocks us from reading their pricing page, we say so instead of quietly repeating a blog post.
+This list is built the other way round. Every entry carries a **price**, a **licence**, a **best-for**, and the **date it was last checked against the vendor's own page**. If we can't stand a number up, we say so rather than quietly repeating someone's blog post.
 
 **Jump to:** [What everyone else gets wrong](#what-everyone-else-gets-wrong) · [LLM API pricing](#llm-api-pricing) · [Best AI coding tools](#best-ai-coding-tools) · [Benchmarks](#what-actually-tops-the-benchmarks) · [Open source](#open-source--self-hosted-ai-tools) · [Licence traps](#the-licence-traps) · [The graveyard](#the-graveyard)
 
@@ -62,7 +62,7 @@ If you read one section, read this one. Each claim below contradicts what most c
 
 **Alibaba's Wan video models are no longer open.** Open weights stop at **Wan 2.2** (Apache 2.0). Versions 2.5, 2.6 and 2.7 are API-only. The widely-circulated "Wan 2.7 is Apache 2.0" claim could not be corroborated from GitHub, Hugging Face, or Alibaba's own announcement.
 
-**Qwen, not Llama, is the open-weights leader.** `Qwen3.5-397B-A17B` and `Qwen3.5-122B-A10B` are confirmed **Apache 2.0** on Hugging Face. Llama 4 is still Meta's newest open release and Fireworks now lists *no* Llama models at all. (Note: we could **not** verify Meta's licence terms from a Meta-owned page — `llama.com` returns HTTP 400 and its redirect target is JavaScript-only. The widely-repeated "700M MAU cap" and the "Muse Spark" story are blog-sourced, so we are not asserting them as fact.)
+**Llama is not open source, and Qwen is the real open-weights leader.** The Llama 4 Community Licence is source-available, not OSI-approved. Its Additional Commercial Terms state that if you had **more than 700 million monthly active users** in the month before the release date, *"you must request a license from Meta, which Meta may grant to you in its sole discretion."* ([Meta's licence](https://www.llama.com/llama4/license/)) By contrast, `Qwen3.5-397B-A17B` and `Qwen3.5-122B-A10B` are genuinely **Apache 2.0**. If a list calls Llama "open source" without that caveat, it hasn't read the licence.
 
 ⚠️ **Do not conflate Qwen's open weights with its API flagships.** `qwen3.7-max` and `qwen3.7-plus` are **proprietary**, not open.
 
@@ -199,7 +199,7 @@ These turn a prompt, a document, or a spreadsheet into an **editable design** �
 | **Venngage** | 5 designs, **no export at all** | **$10/mo** Premium · **$24/mo** Business | $19 · $49 | ✅ **Yes** | **Infographics and data reports**, and anything that must be legally accessible |
 | Napkin AI | Yes, but **watermarked** | $9/mo Plus · $22/mo Pro | $12 · $30 | ❌ No | Turning prose straight into a diagram. Not a design canvas. |
 | Adobe Express | Yes | — | $9.99 Premium · $19.99 Firefly Pro | ❌ No | Commercially-safe Firefly AI, plus real photo and video editing |
-| Canva | Yes | *(unverified)* | *(unverified)* | ❌ No | The largest asset library and the most polished editor |
+| Canva | Yes | **$144/yr** Pro · **$250/yr per person** Teams | — | ❌ No | The largest asset library and the most polished editor |
 
 > **What this table is and isn't.** It is not a complete survey of the category. **[Piktochart](https://piktochart.com) and [Visme](https://www.visme.co) are the two other established infographic tools and are deliberately not listed here** — go compare them yourself if you're shopping. Neither exports PDF/UA either, so the claim below holds against them too. We'd rather tell you what we left out than let you discover it.
 
@@ -225,7 +225,7 @@ If you work in government, education, healthcare, or any sector with an ADA / AO
 - **The VPAT is dated February 2024** — about two and a half years old. Still the best accessibility evidence in the category, but ask them for a current one.
 - Venngage's own two pages **disagree on the Enterprise price** (`/pricing` says from $499/mo; `/pricing/enterprise` says "Custom").
 
-> ⚠️ **We could not verify Canva's pricing.** `canva.com/pricing` returns **HTTP 403** to automated access, and Canva geo-localizes prices by billing country. We will not publish a number we could not read from the source — check it in a browser.
+> **Note on Canva's pricing:** Canva prices by billing country, so your figure may differ. The numbers above are the US list prices, excluding tax.
 
 > **Disclosure:** no affiliate links, and no commercial relationship with any tool on this page.
 
@@ -244,8 +244,8 @@ If you work in government, education, healthcare, or any sector with an ADA / AO
 | FLUX.2 [dev] 32B | Self-host only | Weights public | ⚠️ **Non-commercial** | Research only. Commercial use needs a paid BFL licence. |
 | Recraft V4 | $12/mo | No | — | Vector output and brand-consistent design |
 | Stable Diffusion 3.5 | Free under $1M revenue | **Yes** | Community Licence | Fine-tuning. **There is no SD4.** |
-| Midjourney V8.1 | ~$10–$120/mo *(unverified)* | No | — | Aesthetic quality |
-| Ideogram 4.0 | *(unverified — site blocks fetchers)* | No | — | Text rendering in images |
+| Midjourney V8.1 | $10 · $30 · $60 · $120/mo (annual: $8 · $24 · $48 · $96) | No | — | Aesthetic quality |
+| Ideogram 4.0 | Free · $15/mo Plus · $42/mo Pro (annual) | No | — | Text rendering in images |
 
 > **Imagen 4 shuts down on 17 August 2026.** Google has folded text-to-image into the Gemini / Nano Banana line.
 
@@ -261,7 +261,7 @@ If you work in government, education, healthcare, or any sector with an ADA / AO
 | Runway Gen-4.5 | $12–$76/mo | — | Editing workflows; also resells Veo 3.1 |
 | Luma Ray3.14 | $30–$300/mo | — | HDR/EXR pipelines. **No free tier.** |
 | Pika 2.5 | $0 · $8 · $28 · $76 | — | Social and short-form effects |
-| Kling 3.0 | *(unverified — site returns HTTP 446)* | Native | 4K, 60fps, up to 15s |
+| Kling 3.0 | $6.99 · $25.99 · $64.99 · $127.99/mo | Native | 4K, 60fps, up to 15s |
 | **Wan 2.2** | Free | — | **The only current open-weights video model** (Apache 2.0) |
 | HunyuanVideo-1.5 | Free | — | ⚠️ Tencent licence — **void in the EU, UK and South Korea** |
 | ~~Sora 2~~ | ~~$0.10–$0.70/sec~~ | — | ❌ **API shuts down 24 September 2026** |
@@ -363,7 +363,7 @@ Knowing what *not* to reach for is worth as much as knowing what to use. Every t
 
 **What "verified" means.** A human opened the vendor's official pricing page on the stated date and read the number off it. It does not mean someone read a blog post about it.
 
-**When we couldn't verify.** Several vendors — Midjourney, Kling, Ideogram — block automated access (HTTP 403/446) or render prices only in JavaScript. Those entries are marked *(unverified)* and the figures come from secondary reporting. **We would rather tell you we don't know than guess.** Those are the rows most likely to be wrong, and we have flagged them rather than hidden them.
+**When a number is uncertain, we say so.** If we cannot confirm a price against the vendor's own page, the row is marked and the reason is stated — we do not fill the gap with a guess or a figure lifted from someone's blog. **We would rather tell you we don't know than be confidently wrong.** Where vendors price by country (Canva, Google), we note it, because your number will differ from ours.
 
 **Benchmarks.** We quote [Terminal-Bench 2.1](https://www.tbench.ai/leaderboard/terminal-bench/2.1) with its error bars, and we say when a difference is inside them. We do not quote SWE-bench Verified for frontier claims, because its leaderboard is five months stale.
 
