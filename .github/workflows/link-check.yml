@@ -1,0 +1,42 @@
+name: Link check
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  push:
+    branches: [main]
+    paths: ["README.md", "data/tools.json"]
+  pull_request:
+    paths: ["README.md", "data/tools.json"]
+  workflow_dispatch:
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check every link
+        id: lychee
+        uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress
+            --max-retries 3
+            --timeout 20
+            --accept 200,206,403,429
+            --exclude-path .github
+            README.md
+          fail: false
+          output: link-report.md
+
+      - name: Open an issue when links break
+        if: steps.lychee.outputs.exit_code != 0
+        uses: peter-evans/create-issue-from-file@v5
+        with:
+          title: Dead links found in the tool list
+          content-filepath: link-report.md
+          labels: dead-link, automated

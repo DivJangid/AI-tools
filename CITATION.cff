@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "Awesome AI Tools: A Verified AI Tools Directory"
+message: "If you cite this dataset, please cite it as below."
+type: dataset
+authors:
+  - family-names: Jangid
+    given-names: Divyanshu
+repository-code: "https://github.com/DivJangid/AI-tools"
+url: "https://github.com/DivJangid/AI-tools"
+abstract: >-
+  A curated directory of AI tools in which every entry carries public pricing,
+  API cost per million tokens where applicable, open-source and self-hostable
+  flags, a stated best-use case, and the date a human last verified both the
+  price and the link. Entries for discontinued or mislicensed tools are retained
+  and marked, because knowing what not to use is as valuable as knowing what to use.
+keywords:
+  - ai tools
+  - artificial intelligence
+  - large language models
+  - generative ai
+  - awesome list
+  - open source ai
+license: CC-BY-4.0

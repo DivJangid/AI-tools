@@ -1,0 +1,60 @@
+# The most important check in this repo.
+#
+# GitHub stops server-rendering a README past a size/complexity cliff. Past it,
+# the <article class="markdown-body"> element is simply absent from the HTML that
+# Googlebot receives — the page becomes invisible to search.
+#
+# This is not theoretical. e2b-dev/awesome-ai-agents has ~29,000 stars and gets
+# roughly 11 organic visits a month, because its 212 KB README is not rendered.
+# awesome-selfhosted (305k stars, 322 KB) is likewise unrendered, and its own
+# GitHub Pages site out-ranks the repo.
+#
+# Meanwhile public-apis (219 KB, rendered) pulls ~4,800 organic visits a month
+# and ranks #1 for "free api".
+#
+# Renderability is a prerequisite, not an optimisation. This job fails the build
+# if we ever cross the cliff.
+
+name: Googlebot render check
+
+on:
+  push:
+    branches: [main]
+    paths: ["README.md"]
+  pull_request:
+    paths: ["README.md"]
+  schedule:
+    - cron: "0 7 * * 1"
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Warn if the README is approaching the rendering cliff
+        run: |
+          bytes=$(wc -c < README.md)
+          echo "README is ${bytes} bytes."
+          if [ "$bytes" -gt 204800 ]; then
+            echo "::error::README is ${bytes} bytes (>200 KB). GitHub may stop server-rendering it, which makes the page invisible to Google. Move content to the Pages site."
+            exit 1
+          fi
+          if [ "$bytes" -gt 153600 ]; then
+            echo "::warning::README is ${bytes} bytes. The rendering cliff is around 200 KB — start moving content out."
+          fi
+
+      - name: Confirm Googlebot can actually see the rendered README
+        if: github.event_name != 'pull_request'
+        run: |
+          # Give GitHub a moment to serve the new content.
+          sleep 30
+          html=$(curl -sL -A "Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)" \
+            "https://github.com/${GITHUB_REPOSITORY}")
+          if echo "$html" | grep -q 'markdown-body'; then
+            echo "Rendered: Googlebot receives the README in the HTML."
+          else
+            echo "::error::Googlebot did NOT receive a rendered README. The page is invisible to search. Shrink README.md."
+            exit 1
+          fi

@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/DivJangid/AI-tools/data/tools.schema.json",
+  "title": "AI tool entry",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": ["id", "name", "url", "category", "pricing", "best_for", "verified", "source"],
+    "additionalProperties": false,
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+      "name": { "type": "string", "minLength": 1 },
+      "url": { "type": "string", "format": "uri" },
+      "category": {
+        "type": "string",
+        "enum": ["llm-api", "coding", "agents", "chat", "search", "writing", "image", "video", "audio", "local"]
+      },
+      "pricing": {
+        "type": "string",
+        "description": "Human-readable price. Use 'Free', 'Open weights', or 'Contact sales' where literally true. Never leave blank or guess."
+      },
+      "api_input_per_1m": { "type": ["number", "null"], "description": "USD per 1M input tokens" },
+      "api_output_per_1m": { "type": ["number", "null"], "description": "USD per 1M output tokens" },
+      "free_tier": { "type": "boolean" },
+      "open_source": { "type": "boolean" },
+      "license": { "type": ["string", "null"], "description": "SPDX id, or the actual license name. Do not write 'Apache 2.0' unless you opened the LICENSE file." },
+      "self_hostable": { "type": "boolean" },
+      "best_for": {
+        "type": "string",
+        "description": "The one job this beats everything else at. Not a tagline.",
+        "minLength": 10
+      },
+      "avoid_if": { "type": ["string", "null"] },
+      "status": {
+        "type": "string",
+        "enum": ["active", "deprecated", "shutting-down", "dead"],
+        "default": "active"
+      },
+      "status_note": { "type": ["string", "null"], "description": "Required when status is not 'active'. State the shutdown date." },
+      "verified": { "type": "string", "format": "date", "description": "The date a human last checked the price AND the link." },
+      "source": { "type": "string", "format": "uri", "description": "The official page the pricing came from." },
+      "verification_note": {
+        "type": ["string", "null"],
+        "description": "Set when the primary source could not be reached (403, JS-rendered). Say so plainly rather than quoting a blog as fact."
+      }
+    },
+    "allOf": [
+      {
+        "if": { "properties": { "status": { "const": "dead" } }, "required": ["status"] },
+        "then": { "required": ["status_note"] }
+      },
+      {
+        "if": { "properties": { "status": { "const": "shutting-down" } }, "required": ["status"] },
+        "then": { "required": ["status_note"] }
+      }
+    ]
+  }
+}
