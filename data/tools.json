@@ -308,6 +308,26 @@
     "source": "https://github.com/RooCodeInc/Roo-Code"
   },
   {
+    "id": "agent-qa",
+    "name": "Agent QA",
+    "url": "https://github.com/vostride/agent-qa",
+    "category": "coding",
+    "pricing": "Free package; model, browser, and device provider usage may cost money",
+    "api_input_per_1m": null,
+    "api_output_per_1m": null,
+    "free_tier": true,
+    "open_source": false,
+    "license": "FSL-1.1-ALv2",
+    "self_hostable": true,
+    "best_for": "Repository-level QA when product teams want natural-language browser or mobile flows to retain execution memory and repair changed steps.",
+    "avoid_if": "You need unit-test tooling or a benchmark for evaluating models and agents.",
+    "status": "active",
+    "status_note": null,
+    "verified": "2026-08-16",
+    "source": "https://github.com/vostride/agent-qa",
+    "verification_note": "Source-available under FSL-1.1-ALv2, with each release converting to Apache-2.0 after two years. The package is free to install; configured model, browser, or device providers can charge separately."
+  },
+  {
     "id": "sora-2",
     "name": "Sora 2",
     "url": "https://developers.openai.com/api/docs/guides/video-generation",
