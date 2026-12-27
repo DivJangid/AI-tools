@@ -1,4 +1,5 @@
 [
+  {"id":"lobbyclip","name":"LobbyClip","url":"https://www.lobbyclip.com/","category":"video","pricing":"One-time $4.99 per 480p video / $8.99 per 720p video; prepaid packs available; no subscription","api_input_per_1m":null,"api_output_per_1m":null,"free_tier":false,"open_source":false,"license":null,"self_hostable":false,"best_for":"Making a short two-photo duo clip of friends, couples, or pets through templates rather than building a video pipeline.","avoid_if":"You need a public API, self-hosting, or an ongoing free video plan.","status":"active","status_note":null,"verified":"2026-12-27","source":"https://www.lobbyclip.com/pricing","verification_note":"Free photo-layout preview is not an AI video. One-time 3-second 480p Google-account trial is eligibility, capacity, and daily-window limited. Assistant directly tested sample-photo layout preview only; no paid video-quality benchmark."},
   {
     "id": "claude-opus-4-8",
     "name": "Claude Opus 4.8",
